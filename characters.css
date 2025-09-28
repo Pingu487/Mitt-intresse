@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #5591a9;
+}
+
+h1 {
+  position: absolute;
+  margin-right: 45%;
+  color: #054569;
+}
+.header {
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  font-family: cursive;
+}
+.img-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+.img1 {
+  background-image: url(AAAABecpDxfJUVM7gqzTVNGPKg1HsEMUyLyBhSkvH_tvhyPHpbmWuY9HdWJdiBf6c0JnKtMiO2_ShDb4I-YE7mxY24ZlwFi6JWFYY3KU.jpg);
+  background-size: cover;
+  width: 250px;
+  height: 300px;
+  background-position-x: center;
+  border-radius: 10%;
+}
+.img2 {
+  background-image: url(orb-movements-of-the-earth-episode-01-hubert-hooded.webp);
+  background-size: cover;
+  width: 250px;
+  height: 300px;
+  background-position-x: center;
+  border-radius: 10%;
+}
+.img3 {
+  background-image: url(Nowak_from_Orb.webp);
+  background-size: cover;
+  width: 250px;
+  height: 300px;
+  border-radius: 10%;
+}
+.text-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.text {
+  width: 250px;
+  height: 120px;
+  font-family: cursive;
+  font-size: small;
+  margin: 3px;
+  color: #054569;
+}
+.text2 {
+  font-family: cursive;
+  width: 250px;
+  margin: 3px;
+  color: #054569;
+}
+a {
+  color: #054569;
+  text-decoration: none;
+}
+a:hover {
+  color: #ced7e0;
+}

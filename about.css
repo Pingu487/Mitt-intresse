@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #5591a9;
+}
+
+.header {
+  display: flex;
+  justify-content: right;
+  align-items: right;
+}
+h1 {
+  position: absolute;
+  margin-right: 45%;
+}
+
+.img-container {
+  background-image: url(wp15294207.jpg);
+  background-size: cover;
+  width: 30vw;
+  height: 80vh;
+  border-radius: 5%;
+}
+.text-container {
+  margin-left: 34vw;
+  margin-top: 5vh;
+  width: 330px;
+}
+
+a {
+  color: #054569;
+  text-decoration: none;
+}
+h1 {
+  color: #054569;
+  font-family: cursive;
+}
+h2 {
+  font-family: cursive;
+  margin-right: 20px;
+}
+h3 {
+  color: #054569;
+  font-family: cursive;
+}
+p {
+  color: #054569;
+  font-family: cursive;
+}
+a:hover {
+  color: #ced7e0;
+}
